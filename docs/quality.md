@@ -25,7 +25,7 @@ REXL3 Qwen-27B sends xhigh only inside `chat_template_kwargs`; its server reject
 
 ## Headline scores and truncation
 
-A/C = arithmetic/coding maximum reply budget. Cut A/C/M = share stopped at the output cap, not an additional error count. MMLU always 8K. A dash means unmeasured; pending REXL3 quality is excluded until both seeds finish. Inkling/pico MMLU and needles come from their 16K first-pass sessions, with the same 8K caps.
+A/C = arithmetic/coding maximum reply budget. Cut A/C/M = share stopped at the output cap, not an additional error count. MMLU always 8K. A dash means unmeasured. REXL3 Qwen-27B includes both completed 32K seeds. Inkling/pico MMLU and needles come from their 16K first-pass sessions, with the same 8K caps.
 
 | model / recipe | A/C budget / seeds | arithmetic | cut A | coding | cut C | MMLU-Pro | cut M | needles | agent mini |
 |---|---|---|---|---|---|---|---|---|---|
@@ -36,7 +36,7 @@ A/C = arithmetic/coding maximum reply budget. Cut A/C/M = share stopped at the o
 | Qwen3.8-Flash-Next · REXL3 3.05 bpw | speed only | — | — | — | — | — | — | — | — |
 | Qwen3.8-27B · NVIDIA vLLM | 16K / 2 seeds | 60.4% (29/48) | 33.3% | 37.5% (12/32) | 59.4% | 78.6% (77/98) | 11.2% | **18/18** | 7/12 |
 | Qwen3.8-27B · Mia TensorFold | 32K / 2 seeds | 75.0% (36/48) | 20.8% | 56.2% (18/32) | 25.0% | 81.6% (80/98) | 9.2% | **18/18** | — |
-| Qwen3.8-27B · REXL3 4.00 bpw | 32K pending | pending | — | pending | — | pending | — | pending | — |
+| Qwen3.8-27B · REXL3 4.00 bpw | 32K / 2 seeds | 72.9% (35/48) | 25.0% | 62.5% (20/32) | 18.8% | 80.6% (79/98) | 8.2% | **18/18** | — |
 | Ornith-1.5-122B · Mia EXL3 4 bpw | 16K / 2 seeds | 68.8% (33/48) | 22.9% | 56.2% (18/32) | 31.2% | 80.6% (79/98) | 6.1% | **18/18** | 6/12 |
 | Ornith-1.5-122B · NVFP4 / vLLM | speed only | — | — | — | — | — | — | — | — |
 | GLM-5.3-Flash · EXLR8 bit201 | 16K / 2 seeds | 50.0% (24/48) | 31.2% | **71.9% (23/32)** | 3.1% | **88.8% (87/98)** | 2.0% | **18/18** | 6/12 |

@@ -24,7 +24,7 @@ The original pass used 16,384 reply tokens for arithmetic/coding. Follow-up runs
 
 Mia exact Flash-Next has one completed seed; its second seed was not run after the system was handed back. Its recorded 6/9 needle score includes a lost 240K connection; the two valid documents recovered 6/6 codes. This is an infrastructure gap, not evidence of a model recall failure. No score is borrowed across recipes.
 
-REXL3 Qwen-27B is included at 32K only when both completed seed summaries exist. Otherwise its quality stays pending and no partial score is published.
+REXL3 Qwen-27B includes both completed 32K arithmetic/coding seeds, with 8K MMLU-Pro/needles. Its `reasoning_effort=xhigh` is sent only via `chat_template_kwargs`, because the server rejects the top-level field; sampling and intended effort are unchanged. The earlier failed API-field run is excluded.
 
 ## Exclusions and recovery
 

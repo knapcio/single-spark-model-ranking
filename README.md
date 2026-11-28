@@ -27,13 +27,13 @@ A/C budget applies to arithmetic/coding; MMLU-Pro and needles always use 8K outp
 | [Qwen3.8-Flash-Next · REXL3 3.05 bpw](docs/recipes.md#rexl3) | lossy | speed only | 55.04 | 49.42 | 57.49 | 56.9 | — | 1,158 | 1,103 | 0.24 | — | — | — | — | — |
 | [Qwen3.8-27B · NVIDIA vLLM](docs/recipes.md#qwen-27-vllm) | lossy KV / NVFP4 | 16K / 2 seeds | 34.52 | 27.82 | 36.45 | 170.5 | 183.5 | 2,661 | 1,218 | 8.16 | 60.4% (29/48) | 37.5% (12/32) | 78.6% (77/98) | **18/18** | 7/12 |
 | [Qwen3.8-27B · Mia TensorFold](docs/recipes.md#qwen-27-mia) | lossy KV / prefill | 32K / 2 seeds | 48.31 | 39.01 | 53.46 | 193.7 | 214.0 | 1,833 | 1,131 | 21.43 | 75.0% (36/48) | 56.2% (18/32) | 81.6% (80/98) | **18/18** | — |
-| [Qwen3.8-27B · REXL3 4.00 bpw](docs/recipes.md#rexl3) | lossy | 32K pending | 56.26 | 45.87 | 59.02 | 203.4 | 214.7* | 1,145 | 798 | **0.18** | pending | pending | pending | pending | — |
+| [Qwen3.8-27B · REXL3 4.00 bpw](docs/recipes.md#rexl3) | lossy | 32K / 2 seeds | 56.26 | 45.87 | 59.02 | 203.4 | 214.7* | 1,145 | 798 | **0.18** | 72.9% (35/48) | 62.5% (20/32) | 80.6% (79/98) | **18/18** | — |
 | [Ornith-1.5-122B · Mia EXL3 4 bpw](docs/recipes.md#ornith-exl3) | lossy | 16K / 2 seeds | 55.71 | 48.78 | 57.14 | 60.4 | — | 2,245 | 1,236 | 0.42 | 68.8% (33/48) | 56.2% (18/32) | 80.6% (79/98) | **18/18** | 6/12 |
 | [Ornith-1.5-122B · NVFP4 / vLLM](docs/recipes.md#ornith-nvfp4) | lossy KV / NVFP4 | speed only | 36.81 | 29.16 | 38.81 | 84.6 | — | 2,768 | 1,242 | 8.01 | — | — | — | — | — |
 | [GLM-5.3-Flash · EXLR8 bit201](docs/recipes.md#glm) | lossy | 16K / 2 seeds | 33.91 | 26.59 | 40.83 | 57.8 | — | 964 | 910 | 19.29 | 50.0% (24/48) | **71.9% (23/32)** | **88.8% (87/98)** | **18/18** | 6/12 |
 
 - **Pico profile:** c8/c24 use 16 lanes; speedbench/prefill/TTFT use default three lanes. Other slot limits and queues differ across recipes.
-- **\*** REXL3 Qwen-27B c24 has **4 failed requests**; the value is retained with this qualification. Its 32K quality is **pending** until both seed summaries complete.
+- **\*** REXL3 Qwen-27B c24 has **4 failed requests**; the value is retained with this qualification.
 - **†** Mia exact Flash-Next: one seed, regraded coding; the 240K needle connection was lost. **6/9 recorded, 6/6 valid codes**; missing results are not model failures.
 - Inkling/pico use completed **32K arithmetic/coding** with their original **8K MMLU/needles**. NVIDIA Qwen-27B, Ornith EXL3 and GLM retain **16K arithmetic/coding**. Existing Ornith EXL3 quality is shown; Ornith NVFP4 and REXL3 Flash-Next are speed-only.
 - Agentbench scores belong only to the tested recipe. Inkling and pico tie at 9/12; no score transfers to another engine. [All counts, 16K history and truncation rates](docs/quality.md).

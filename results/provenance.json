@@ -210,5 +210,13 @@
   {
     "artifact": "results/qwen-fn-pico/thinking-16-lane-summary.json",
     "source_sha256": "63036642e8b0a76e14d39f058227cc9919ef600d4cfc1f182525f42d0af6f7f0"
+  },
+  {
+    "artifact": "results/qwen-27-rexl3/quality-seed-1/summary.json",
+    "source_sha256": "d32796db47dd7ed11a5538eae4d4106e5359741e975400e77f3e047243f604af"
+  },
+  {
+    "artifact": "results/qwen-27-rexl3/quality-seed-2/summary.json",
+    "source_sha256": "4446fc11bc46aac58bdc834864bce635c62036f30c5e2a6f2fd017d5b4a26ea3"
   }
 ]

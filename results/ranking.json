@@ -362,9 +362,38 @@
     "speed_failures": {
       "think_c24_failed": 4
     },
-    "quality_status": "pending (32K, two seeds required)",
-    "quality_seeds": 0,
-    "quality": {}
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 35,
+        "n": 48,
+        "pct": 72.91666666666667,
+        "truncated": 12,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 20,
+        "n": 32,
+        "pct": 62.5,
+        "truncated": 6,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 79,
+        "n": 98,
+        "pct": 80.61224489795919,
+        "truncated": 8,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      }
+    }
   },
   {
     "id": "ornith-exl3",

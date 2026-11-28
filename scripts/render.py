@@ -97,7 +97,7 @@ REXL3 Qwen-27B sends xhigh only inside `chat_template_kwargs`; its server reject
 
 ## Headline scores and truncation
 
-A/C = arithmetic/coding maximum reply budget. Cut A/C/M = share stopped at the output cap, not an additional error count. MMLU always 8K. A dash means unmeasured; pending REXL3 quality is excluded until both seeds finish. Inkling/pico MMLU and needles come from their 16K first-pass sessions, with the same 8K caps.
+A/C = arithmetic/coding maximum reply budget. Cut A/C/M = share stopped at the output cap, not an additional error count. MMLU always 8K. A dash means unmeasured. REXL3 Qwen-27B includes both completed 32K seeds. Inkling/pico MMLU and needles come from their 16K first-pass sessions, with the same 8K caps.
 
 | model / recipe | A/C budget / seeds | arithmetic | cut A | coding | cut C | MMLU-Pro | cut M | needles | agent mini |
 |---|---|---|---|---|---|---|---|---|---|
@@ -161,7 +161,7 @@ def render_html():
 <div class="footer"><p><b>Green = best per column</b> (TTFT: lower). Speed / thinking / prefill: tok/s. Cached TTFT: seconds. “—” = not measured. </p>
 <p>Speedbench: c1, 73 prompts, T=0, 256 tokens, effort low. Thinking: aggregate at offered c8/c24, model-specific high effort; queues differ. Pico thinking uses 16 lanes; its other speed cells use 3.</p>
 <p>Quality: A/C = arithmetic/coding reply budget (16K or 32K); MMLU-Pro/needles 8K. Percentages pool repeated tasks over the shown seeds. Agent mini: separate 32K-output run; scores only.</p>
-<p>* REXL3 Qwen-27B c24: 4 failed requests. † Mia exact: 6/9 codes recorded; 240K connection lost, 6/6 valid codes, one seed only. REXL3 Qwen-27B quality pending both seeds.</p>
+<p>* REXL3 Qwen-27B c24: 4 failed requests. † Mia exact: 6/9 codes recorded; 240K connection lost, 6/6 valid codes, one seed only.</p>
 <p>Small samples; mixed budgets and recipe defaults. Bold/green values are descriptive point estimates. Full settings, counts, caveats and summaries: <span class="link">github.com/knapcio/single-spark-model-ranking</span></p></div></html>'''
 
 
@@ -184,7 +184,7 @@ A/C budget applies to arithmetic/coding; MMLU-Pro and needles always use 8K outp
 ''' + markdown_table() + '''
 
 - **Pico profile:** c8/c24 use 16 lanes; speedbench/prefill/TTFT use default three lanes. Other slot limits and queues differ across recipes.
-- **\\*** REXL3 Qwen-27B c24 has **4 failed requests**; the value is retained with this qualification. Its 32K quality is **pending** until both seed summaries complete.
+- **\\*** REXL3 Qwen-27B c24 has **4 failed requests**; the value is retained with this qualification.
 - **†** Mia exact Flash-Next: one seed, regraded coding; the 240K needle connection was lost. **6/9 recorded, 6/6 valid codes**; missing results are not model failures.
 - Inkling/pico use completed **32K arithmetic/coding** with their original **8K MMLU/needles**. NVIDIA Qwen-27B, Ornith EXL3 and GLM retain **16K arithmetic/coding**. Existing Ornith EXL3 quality is shown; Ornith NVFP4 and REXL3 Flash-Next are speed-only.
 - Agentbench scores belong only to the tested recipe. Inkling and pico tie at 9/12; no score transfers to another engine. [All counts, 16K history and truncation rates](docs/quality.md).
