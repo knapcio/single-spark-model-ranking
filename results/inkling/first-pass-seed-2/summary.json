@@ -1,0 +1,70 @@
+{
+  "seed": 2,
+  "conc": 24,
+  "subset": "core",
+  "parts": {
+    "arith": {
+      "n": 24,
+      "solved": 13,
+      "pct": 54.2,
+      "wilson95": [
+        0.351,
+        0.721
+      ],
+      "errors": 0,
+      "truncated": 11,
+      "completion_tokens": 284952,
+      "solved_strict": 13
+    },
+    "coding": {
+      "n": 16,
+      "solved": 11,
+      "pct": 68.8,
+      "wilson95": [
+        0.444,
+        0.858
+      ],
+      "errors": 0,
+      "truncated": 3,
+      "completion_tokens": 168691,
+      "solved_strict": 11,
+      "grade_infra_errors": 0
+    },
+    "mmlu": {
+      "n": 49,
+      "solved": 37,
+      "pct": 75.5,
+      "wilson95": [
+        0.619,
+        0.854
+      ],
+      "errors": 0,
+      "truncated": 6,
+      "completion_tokens": 126262
+    },
+    "needle": {
+      "n": 3,
+      "solved": 3,
+      "pct": 100.0,
+      "wilson95": [
+        0.438,
+        1.0
+      ],
+      "errors": 0,
+      "truncated": 0,
+      "completion_tokens": 1149,
+      "by_length": {
+        "32k": "3/3 (30265 tok)",
+        "128k": "3/3 (117946 tok)",
+        "240k": "3/3 (221894 tok)"
+      }
+    }
+  },
+  "maxtok": {
+    "arith": 16384,
+    "coding": 16384,
+    "mmlu": 8192,
+    "needle": 8192
+  },
+  "wall_s": 1568.5
+}

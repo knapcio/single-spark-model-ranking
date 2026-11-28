@@ -1,0 +1,52 @@
+{
+  "model": "Qwen3.8-Flash-Next",
+  "seed": 2,
+  "conc": 16,
+  "subset": "core",
+  "parts": {
+    "arith": {
+      "n": 24,
+      "solved": 18,
+      "pct": 75.0,
+      "wilson95": [
+        0.551,
+        0.88
+      ],
+      "errors": 0,
+      "truncated": 5,
+      "completion_tokens": 263838,
+      "solved_strict": 18
+    },
+    "coding": {
+      "n": 16,
+      "solved": 10,
+      "pct": 62.5,
+      "wilson95": [
+        0.386,
+        0.815
+      ],
+      "errors": 0,
+      "truncated": 6,
+      "completion_tokens": 384461,
+      "solved_strict": 10,
+      "grade_infra_errors": 0
+    }
+  },
+  "maxtok": {
+    "arith": 32768,
+    "coding": 32768,
+    "mmlu": 8192,
+    "needle": 8192
+  },
+  "wall_s": 6985.1,
+  "sampling": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0
+    },
+    "extra_body": {}
+  }
+}

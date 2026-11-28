@@ -1,0 +1,81 @@
+{
+  "model": "nvidia/Qwen3.8-27B-NVFP4",
+  "seed": 1,
+  "conc": 8,
+  "subset": "core",
+  "parts": {
+    "arith": {
+      "n": 24,
+      "solved": 14,
+      "pct": 58.3,
+      "wilson95": [
+        0.388,
+        0.755
+      ],
+      "errors": 0,
+      "truncated": 7,
+      "completion_tokens": 199957,
+      "solved_strict": 14
+    },
+    "coding": {
+      "n": 16,
+      "solved": 4,
+      "pct": 25.0,
+      "wilson95": [
+        0.102,
+        0.495
+      ],
+      "errors": 0,
+      "truncated": 11,
+      "completion_tokens": 222025,
+      "solved_strict": 4,
+      "grade_infra_errors": 0
+    },
+    "mmlu": {
+      "n": 49,
+      "solved": 40,
+      "pct": 81.6,
+      "wilson95": [
+        0.686,
+        0.9
+      ],
+      "errors": 0,
+      "truncated": 4,
+      "completion_tokens": 95599
+    },
+    "needle": {
+      "n": 3,
+      "solved": 3,
+      "pct": 100.0,
+      "wilson95": [
+        0.438,
+        1.0
+      ],
+      "errors": 0,
+      "truncated": 0,
+      "completion_tokens": 712,
+      "by_length": {
+        "32k": "3/3 (28821 tok)",
+        "128k": "3/3 (114767 tok)",
+        "240k": "3/3 (216446 tok)"
+      }
+    }
+  },
+  "maxtok": {
+    "arith": 16384,
+    "coding": 16384,
+    "mmlu": 8192,
+    "needle": 8192
+  },
+  "wall_s": 3487.9,
+  "sampling": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0
+    },
+    "extra_body": {}
+  }
+}

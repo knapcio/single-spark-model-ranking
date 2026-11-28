@@ -1,0 +1,27 @@
+{
+  "table": [
+    {
+      "context": 8192,
+      "n_failed": 0,
+      "ttft_cold_s": 7.141,
+      "ttft_cached_s": 0.138,
+      "prefill_tok_s": 1145.1
+    },
+    {
+      "context": 32768,
+      "n_failed": 0,
+      "ttft_cold_s": 30.956,
+      "ttft_cached_s": 0.179,
+      "prefill_tok_s": 1059.1,
+      "decode_tok_s": 50.413
+    },
+    {
+      "context": 131072,
+      "n_failed": 0,
+      "ttft_cold_s": 163.202,
+      "ttft_cached_s": 0.341,
+      "prefill_tok_s": 797.5,
+      "decode_tok_s": 37.082
+    }
+  ]
+}

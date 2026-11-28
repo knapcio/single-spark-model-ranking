@@ -1,0 +1,18 @@
+[
+  {
+    "concurrency": 1,
+    "requests": 3,
+    "failed": 0,
+    "aggregate_tok_s": 42.7,
+    "per_request_decode_tok_s_median": 46.5,
+    "ttft_median_s": 0.26
+  },
+  {
+    "concurrency": 8,
+    "requests": 16,
+    "failed": 0,
+    "aggregate_tok_s": 84.6,
+    "per_request_decode_tok_s_median": 23.9,
+    "ttft_median_s": 109.53
+  }
+]

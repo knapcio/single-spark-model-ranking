@@ -1,0 +1,81 @@
+{
+  "model": "Qwen3.8-Flash-Next",
+  "seed": 1,
+  "conc": 5,
+  "subset": "core",
+  "parts": {
+    "arith": {
+      "n": 24,
+      "solved": 20,
+      "pct": 83.3,
+      "wilson95": [
+        0.641,
+        0.933
+      ],
+      "errors": 0,
+      "truncated": 4,
+      "completion_tokens": 262683,
+      "solved_strict": 20
+    },
+    "coding": {
+      "n": 16,
+      "solved": 7,
+      "pct": 43.8,
+      "wilson95": [
+        0.231,
+        0.668
+      ],
+      "errors": 0,
+      "truncated": 6,
+      "completion_tokens": 366314,
+      "solved_strict": 7,
+      "grade_infra_errors": 0
+    },
+    "mmlu": {
+      "n": 49,
+      "solved": 40,
+      "pct": 81.6,
+      "wilson95": [
+        0.686,
+        0.9
+      ],
+      "errors": 0,
+      "truncated": 6,
+      "completion_tokens": 108959
+    },
+    "needle": {
+      "n": 3,
+      "solved": 3,
+      "pct": 100.0,
+      "wilson95": [
+        0.438,
+        1.0
+      ],
+      "errors": 0,
+      "truncated": 0,
+      "completion_tokens": 548,
+      "by_length": {
+        "32k": "3/3 (28821 tok)",
+        "128k": "3/3 (114767 tok)",
+        "240k": "3/3 (216445 tok)"
+      }
+    }
+  },
+  "maxtok": {
+    "arith": 32768,
+    "coding": 32768,
+    "mmlu": 8192,
+    "needle": 8192
+  },
+  "wall_s": 7655.2,
+  "sampling": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0
+    },
+    "extra_body": {}
+  }
+}

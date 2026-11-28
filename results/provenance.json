@@ -1,0 +1,214 @@
+[
+  {
+    "artifact": "results/inkling/speedbench.json",
+    "source_sha256": "39caa2371f76fa6800fc364991976ba0b3d317089bc86977d14b4ab060e7306f"
+  },
+  {
+    "artifact": "results/inkling/longctx.json",
+    "source_sha256": "ceaa49850c22f6050fe8dcd2dadd5f537d249841fe6b62c44a0b840da39110b0"
+  },
+  {
+    "artifact": "results/inkling/thinking-summary.json",
+    "source_sha256": "12f6f82fa41431ca7006497390b815b35c07f729b824fea3494933643c07087e"
+  },
+  {
+    "artifact": "results/inkling/quality-seed-1/summary.json",
+    "source_sha256": "0007c140c6a4a57f5e247a80b72ed74a993333e697aea297a36f2d4048c9e1ca"
+  },
+  {
+    "artifact": "results/inkling/quality-seed-2/summary.json",
+    "source_sha256": "5410f59799811c13f89417404bf5a8ed6c460bf2e6b7196f3356cfe3ac421b84"
+  },
+  {
+    "artifact": "results/inkling/first-pass-seed-1/summary.json",
+    "source_sha256": "08d9dab27e3f59e5c7ac1ec91abd7ebfaeb675c8296cf1ac64a2399f4a505e2d"
+  },
+  {
+    "artifact": "results/inkling/first-pass-seed-2/summary.json",
+    "source_sha256": "2acd8c0485fc47781fad7053f6ddd3444b8b61459b59e934b2561eb78052af85"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/speedbench.json",
+    "source_sha256": "3d8ea250e358b6dd8acc609b8a69db9e5c550dd3ab51d7edd848220d6f42bd44"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/longctx.json",
+    "source_sha256": "bf663695c5076d151585599366609594ab2e325535982c80b0f6d3b31e4cdc32"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/thinking-summary.json",
+    "source_sha256": "543555906c1ecc9b8a3e3a114307c89a40f03d1846087d3ab6ff73bc4c304dc7"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/quality-seed-1/summary.json",
+    "source_sha256": "562eba49bf316589aeee066f6e16fc40c301e98285cf1ccf8d9059951680b405"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/quality-seed-2/summary.json",
+    "source_sha256": "d3259b89d76c168eae0010f5643a84863691516fcaf789c0eecc3cda3ec4ffdf"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/first-pass-seed-1/summary.json",
+    "source_sha256": "c65b936b148bcb073d303415436fc1f6615784bc8026a5ae4a9ef987cbd8cafa"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/first-pass-seed-2/summary.json",
+    "source_sha256": "cf6eb0c37f18006eb7c9cea105ab293ca1c1d59522454973911cdc7c46821046"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-exact/speedbench.json",
+    "source_sha256": "fbcc330be19e0a9267bdc92946a53ca41dfd9baab5a0288bf682b4e3d03527dc"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-exact/longctx.json",
+    "source_sha256": "4a5f11461072b4fd35a0d1549923c0ea7e5f591221dc6706158806a37385e59a"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-exact/thinking-summary.json",
+    "source_sha256": "2cd8bc6867ece4135cefb7b04903263418e9ded6388054f2af8611cc9a052f7e"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-exact/quality-seed-1/summary.json",
+    "source_sha256": "b2e1e69d5ea80969ce78835b783e9e3e5f68a577d0eb830be10dc82287af08b0"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-fp8/speedbench.json",
+    "source_sha256": "653cfba4d6dafe8077e548a146821fdb77ec55e1005b84ee853a04fa86bc0680"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-fp8/longctx.json",
+    "source_sha256": "e6c4add3187348ae150eba4b15cda71e0ed46a6404f353cabddfd7e037810541"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-fp8/thinking-summary.json",
+    "source_sha256": "3ff3a7fa9d5a6b92aa12a3f6651a06b2023ce0e5ee5caed7d1bc99cda33cb9e3"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-fp8/quality-seed-1/summary.json",
+    "source_sha256": "e018aedb558288742545571cf75f2ab3e2c1ab6996746463b0087f48d5f4cf47"
+  },
+  {
+    "artifact": "results/qwen-fn-mia-fp8/quality-seed-2/summary.json",
+    "source_sha256": "31e7d0ddf04e13c3f52b1e40f9c4a1e126bef0bc89476b8130a55e187c521ce3"
+  },
+  {
+    "artifact": "results/qwen-fn-rexl3/speedbench.json",
+    "source_sha256": "703cad82776da7df98ee2f827e9d0e82849f733c7b3dc919526ec9a3d1df4996"
+  },
+  {
+    "artifact": "results/qwen-fn-rexl3/longctx.json",
+    "source_sha256": "201b0a259c0b1667d1d37a400856612847446584505ed5f9daa26f61ff707c34"
+  },
+  {
+    "artifact": "results/qwen-fn-rexl3/thinking-summary.json",
+    "source_sha256": "edc368ad11e7eb95622b4f32a77b1df61d65cfae560bc614fedf3d84f5735f54"
+  },
+  {
+    "artifact": "results/qwen-27-vllm/speedbench.json",
+    "source_sha256": "45ff5707447e4c88637be9a64553d4be0673380fd25227beaa64a702e7fa1564"
+  },
+  {
+    "artifact": "results/qwen-27-vllm/longctx.json",
+    "source_sha256": "6d1553500c024c7d599586cf719b0b089a8b448b4d0922341a6efc62461bc73f"
+  },
+  {
+    "artifact": "results/qwen-27-vllm/thinking-summary.json",
+    "source_sha256": "c3d2cad86636359f1536a76cb87c9bbe5bfb115c0b391eff58eb653559c1b56e"
+  },
+  {
+    "artifact": "results/qwen-27-vllm/quality-seed-1/summary.json",
+    "source_sha256": "290c302fceadb146fd5fc0eea123a090be46f18f0720d660bc8915dd6695b0ea"
+  },
+  {
+    "artifact": "results/qwen-27-vllm/quality-seed-2/summary.json",
+    "source_sha256": "73acb6b284198e490c9f2e963d9ae3cbad15aca01c9f692b2b9730512648e227"
+  },
+  {
+    "artifact": "results/qwen-27-mia/speedbench.json",
+    "source_sha256": "ac563d1a650e41804447df669866c9fff1111e12bdaaa75399d5a638fa57d410"
+  },
+  {
+    "artifact": "results/qwen-27-mia/longctx.json",
+    "source_sha256": "3cca76f655c3a6a20254be86a8246d020d0dec96f5ca9214322ab47cf1471064"
+  },
+  {
+    "artifact": "results/qwen-27-mia/thinking-summary.json",
+    "source_sha256": "a794f722323d62d4d44100f6cf166bc886f858b41e996212271b802dd69c4459"
+  },
+  {
+    "artifact": "results/qwen-27-mia/quality-seed-1/summary.json",
+    "source_sha256": "4948990276683cff9fe12f47df0c49a9fade93d7d26531cb4c5c5ba31e686466"
+  },
+  {
+    "artifact": "results/qwen-27-mia/quality-seed-2/summary.json",
+    "source_sha256": "e675e97c77ee22a06eb2c0d0254319367d23b2514c2aa9254112afe0da715b43"
+  },
+  {
+    "artifact": "results/qwen-27-rexl3/speedbench.json",
+    "source_sha256": "b739b346eaa7e99a40ff2bd890894207a35de80f313fb7cafa6809111bbfbc65"
+  },
+  {
+    "artifact": "results/qwen-27-rexl3/longctx.json",
+    "source_sha256": "f4b9df4d8443d871219f0418dc3deaf680f6276017ac54017fa658162d539221"
+  },
+  {
+    "artifact": "results/qwen-27-rexl3/thinking-summary.json",
+    "source_sha256": "1bf3f1e8763d6750f4fdea6f751823aa09c9644771b7e3f5d60e4c2dc6ba9790"
+  },
+  {
+    "artifact": "results/ornith-exl3/speedbench.json",
+    "source_sha256": "42f114f96f0dc0c05823cc4c7a1111fa1edc936a0fce4fa8b1afdb3685d337f6"
+  },
+  {
+    "artifact": "results/ornith-exl3/longctx.json",
+    "source_sha256": "7242d7797237c61da4d217b1bc6bbdb27d7c0be0a51b42acfed9a5ac25ff3b22"
+  },
+  {
+    "artifact": "results/ornith-exl3/thinking-summary.json",
+    "source_sha256": "9328ad035ff28969c5fe387222c10779e86d6dc537d8617844dc09fde588aa73"
+  },
+  {
+    "artifact": "results/ornith-exl3/quality-seed-1/summary.json",
+    "source_sha256": "006ec9e8844fd7edb19528509ec1e1723cba6f42c98b51647a235f9464faa205"
+  },
+  {
+    "artifact": "results/ornith-exl3/quality-seed-2/summary.json",
+    "source_sha256": "83ba4075fc2b38989b3e0ffc35f43e1e572948339f371f4124c69cc89db77b3e"
+  },
+  {
+    "artifact": "results/ornith-nvfp4/speedbench.json",
+    "source_sha256": "50ca031e56879971ce8b8f0e0c2541b2e7e84312bc0bcd29988ae71000cd3744"
+  },
+  {
+    "artifact": "results/ornith-nvfp4/longctx.json",
+    "source_sha256": "2104ef4ec2141379b7aa792b5a2111f449e184d7a37008ec5a21bf261cbd61b5"
+  },
+  {
+    "artifact": "results/ornith-nvfp4/thinking-summary.json",
+    "source_sha256": "4d71bc72da28c06054f15b26d5aa5d8e8edefe62a68e2b22cd711c9f3653c4db"
+  },
+  {
+    "artifact": "results/glm/speedbench.json",
+    "source_sha256": "ac4ecc24f4852338fd30326425b23b69a3debb9eb26dc38e8be8841fe710ccd7"
+  },
+  {
+    "artifact": "results/glm/longctx.json",
+    "source_sha256": "dbf47ba956fb0a4e10029780d7de340ef4c6548252519d657885b1c9dedd7dbf"
+  },
+  {
+    "artifact": "results/glm/thinking-summary.json",
+    "source_sha256": "1648cadf8848c912f3b7a29bcef61ea711b84e2e861f681ead6975acd4e89a5f"
+  },
+  {
+    "artifact": "results/glm/quality-seed-1/summary.json",
+    "source_sha256": "b947dd5d212553696c3b9c3ebf75c6abc58a982058b00f573d5a902223407236"
+  },
+  {
+    "artifact": "results/glm/quality-seed-2/summary.json",
+    "source_sha256": "a6dfbd9b74dcc4deae572072bd6e39c6ca98c4de9bd1153068ba395802ad0aa3"
+  },
+  {
+    "artifact": "results/qwen-fn-pico/thinking-16-lane-summary.json",
+    "source_sha256": "63036642e8b0a76e14d39f058227cc9919ef600d4cfc1f182525f42d0af6f7f0"
+  }
+]

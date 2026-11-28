@@ -1,0 +1,503 @@
+[
+  {
+    "id": "inkling",
+    "model": "Inkling-2-Mini",
+    "recipe": "SGLang v2.9.7",
+    "numerics": "exact",
+    "recipe_anchor": "inkling",
+    "budget_k": 32,
+    "speed": {
+      "sb_ALL": 73.33,
+      "sb_prose": 65.38,
+      "sb_code": 82.03,
+      "think_c8_agg": 268.3,
+      "think_c24_agg": 547.5,
+      "pf_8k": 5715.0,
+      "pf_128k": 3855.6,
+      "ttft_cached_32k": 0.256
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 34,
+        "n": 48,
+        "pct": 70.83333333333333,
+        "truncated": 13,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 23,
+        "n": 32,
+        "pct": 71.875,
+        "truncated": 5,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 76,
+        "n": 98,
+        "pct": 77.55102040816327,
+        "truncated": 11,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      },
+      "agentbench": {
+        "solved": 9,
+        "n": 12,
+        "pct": 75.0
+      }
+    }
+  },
+  {
+    "id": "qwen-fn-pico",
+    "model": "Qwen3.8-Flash-Next",
+    "recipe": "pico",
+    "numerics": "exact",
+    "recipe_anchor": "qwen-fn-pico",
+    "budget_k": 32,
+    "speed": {
+      "sb_ALL": 60.53,
+      "sb_prose": 52.66,
+      "sb_code": 61.88,
+      "think_c8_agg": 144.2,
+      "think_c24_agg": 211.8,
+      "pf_8k": 2380.6,
+      "pf_128k": 2310.3,
+      "ttft_cached_32k": 14.082
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 36,
+        "n": 48,
+        "pct": 75.0,
+        "truncated": 10,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 18,
+        "n": 32,
+        "pct": 56.25,
+        "truncated": 13,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 78,
+        "n": 98,
+        "pct": 79.59183673469387,
+        "truncated": 13,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      },
+      "agentbench": {
+        "solved": 9,
+        "n": 12,
+        "pct": 75.0
+      }
+    }
+  },
+  {
+    "id": "qwen-fn-mia-exact",
+    "model": "Qwen3.8-Flash-Next",
+    "recipe": "Mia exact",
+    "numerics": "exact",
+    "recipe_anchor": "qwen-fn-mia",
+    "budget_k": 32,
+    "speed": {
+      "sb_ALL": 51.08,
+      "sb_prose": 44.51,
+      "sb_code": 52.21,
+      "think_c8_agg": 92.0,
+      "think_c24_agg": null,
+      "pf_8k": 2138.4,
+      "pf_128k": 1961.1,
+      "ttft_cached_32k": 8.544
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 1,
+    "quality": {
+      "arith": {
+        "solved": 18,
+        "n": 24,
+        "pct": 75.0,
+        "truncated": 5,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 8,
+        "n": 16,
+        "pct": 50.0,
+        "truncated": 7,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 39,
+        "n": 49,
+        "pct": 79.59183673469387,
+        "truncated": 6,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 6,
+        "n": 9,
+        "pct": 66.66666666666667,
+        "truncated": 0,
+        "errors": 1
+      }
+    }
+  },
+  {
+    "id": "qwen-fn-mia-fp8",
+    "model": "Qwen3.8-Flash-Next",
+    "recipe": "Mia FP8",
+    "numerics": "lossy KV",
+    "recipe_anchor": "qwen-fn-mia",
+    "budget_k": 32,
+    "speed": {
+      "sb_ALL": 50.59,
+      "sb_prose": 43.44,
+      "sb_code": 52.09,
+      "think_c8_agg": 106.5,
+      "think_c24_agg": null,
+      "pf_8k": 2206.1,
+      "pf_128k": 2032.2,
+      "ttft_cached_32k": 15.157
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 38,
+        "n": 48,
+        "pct": 79.16666666666667,
+        "truncated": 10,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 15,
+        "n": 32,
+        "pct": 46.875,
+        "truncated": 13,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 81,
+        "n": 98,
+        "pct": 82.65306122448979,
+        "truncated": 11,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      }
+    }
+  },
+  {
+    "id": "qwen-fn-rexl3",
+    "model": "Qwen3.8-Flash-Next",
+    "recipe": "REXL3 3.05 bpw",
+    "numerics": "lossy",
+    "recipe_anchor": "rexl3",
+    "budget_k": null,
+    "speed": {
+      "sb_ALL": 55.04,
+      "sb_prose": 49.42,
+      "sb_code": 57.49,
+      "think_c8_agg": 56.9,
+      "think_c24_agg": null,
+      "pf_8k": 1157.9,
+      "pf_128k": 1103.2,
+      "ttft_cached_32k": 0.243
+    },
+    "speed_failures": {},
+    "quality_status": "speed only",
+    "quality_seeds": 0,
+    "quality": {}
+  },
+  {
+    "id": "qwen-27-vllm",
+    "model": "Qwen3.8-27B",
+    "recipe": "NVIDIA vLLM",
+    "numerics": "lossy KV / NVFP4",
+    "recipe_anchor": "qwen-27-vllm",
+    "budget_k": 16,
+    "speed": {
+      "sb_ALL": 34.52,
+      "sb_prose": 27.82,
+      "sb_code": 36.45,
+      "think_c8_agg": 170.5,
+      "think_c24_agg": 183.5,
+      "pf_8k": 2661.3,
+      "pf_128k": 1217.9,
+      "ttft_cached_32k": 8.164
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 29,
+        "n": 48,
+        "pct": 60.416666666666664,
+        "truncated": 16,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 12,
+        "n": 32,
+        "pct": 37.5,
+        "truncated": 19,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 77,
+        "n": 98,
+        "pct": 78.57142857142857,
+        "truncated": 11,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      },
+      "agentbench": {
+        "solved": 7,
+        "n": 12,
+        "pct": 58.333333333333336
+      }
+    }
+  },
+  {
+    "id": "qwen-27-mia",
+    "model": "Qwen3.8-27B",
+    "recipe": "Mia TensorFold",
+    "numerics": "lossy KV / prefill",
+    "recipe_anchor": "qwen-27-mia",
+    "budget_k": 32,
+    "speed": {
+      "sb_ALL": 48.31,
+      "sb_prose": 39.01,
+      "sb_code": 53.46,
+      "think_c8_agg": 193.7,
+      "think_c24_agg": 214.0,
+      "pf_8k": 1832.6,
+      "pf_128k": 1130.7,
+      "ttft_cached_32k": 21.432
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 36,
+        "n": 48,
+        "pct": 75.0,
+        "truncated": 10,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 18,
+        "n": 32,
+        "pct": 56.25,
+        "truncated": 8,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 80,
+        "n": 98,
+        "pct": 81.63265306122449,
+        "truncated": 9,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      }
+    }
+  },
+  {
+    "id": "qwen-27-rexl3",
+    "model": "Qwen3.8-27B",
+    "recipe": "REXL3 4.00 bpw",
+    "numerics": "lossy",
+    "recipe_anchor": "rexl3",
+    "budget_k": 32,
+    "speed": {
+      "sb_ALL": 56.26,
+      "sb_prose": 45.87,
+      "sb_code": 59.02,
+      "think_c8_agg": 203.4,
+      "think_c24_agg": 214.7,
+      "pf_8k": 1145.1,
+      "pf_128k": 797.5,
+      "ttft_cached_32k": 0.179
+    },
+    "speed_failures": {
+      "think_c24_failed": 4
+    },
+    "quality_status": "pending (32K, two seeds required)",
+    "quality_seeds": 0,
+    "quality": {}
+  },
+  {
+    "id": "ornith-exl3",
+    "model": "Ornith-1.5-122B",
+    "recipe": "Mia EXL3 4 bpw",
+    "numerics": "lossy",
+    "recipe_anchor": "ornith-exl3",
+    "budget_k": 16,
+    "speed": {
+      "sb_ALL": 55.71,
+      "sb_prose": 48.78,
+      "sb_code": 57.14,
+      "think_c8_agg": 60.4,
+      "think_c24_agg": null,
+      "pf_8k": 2245.0,
+      "pf_128k": 1235.5,
+      "ttft_cached_32k": 0.425
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 33,
+        "n": 48,
+        "pct": 68.75,
+        "truncated": 11,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 18,
+        "n": 32,
+        "pct": 56.25,
+        "truncated": 10,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 79,
+        "n": 98,
+        "pct": 80.61224489795919,
+        "truncated": 6,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      },
+      "agentbench": {
+        "solved": 6,
+        "n": 12,
+        "pct": 50.0
+      }
+    }
+  },
+  {
+    "id": "ornith-nvfp4",
+    "model": "Ornith-1.5-122B",
+    "recipe": "NVFP4 / vLLM",
+    "numerics": "lossy KV / NVFP4",
+    "recipe_anchor": "ornith-nvfp4",
+    "budget_k": null,
+    "speed": {
+      "sb_ALL": 36.81,
+      "sb_prose": 29.16,
+      "sb_code": 38.81,
+      "think_c8_agg": 84.6,
+      "think_c24_agg": null,
+      "pf_8k": 2768.3,
+      "pf_128k": 1241.7,
+      "ttft_cached_32k": 8.011
+    },
+    "speed_failures": {},
+    "quality_status": "speed only",
+    "quality_seeds": 0,
+    "quality": {}
+  },
+  {
+    "id": "glm",
+    "model": "GLM-5.3-Flash",
+    "recipe": "EXLR8 bit201",
+    "numerics": "lossy",
+    "recipe_anchor": "glm",
+    "budget_k": 16,
+    "speed": {
+      "sb_ALL": 33.91,
+      "sb_prose": 26.59,
+      "sb_code": 40.83,
+      "think_c8_agg": 57.8,
+      "think_c24_agg": null,
+      "pf_8k": 964.1,
+      "pf_128k": 909.7,
+      "ttft_cached_32k": 19.288
+    },
+    "speed_failures": {},
+    "quality_status": "complete",
+    "quality_seeds": 2,
+    "quality": {
+      "arith": {
+        "solved": 24,
+        "n": 48,
+        "pct": 50.0,
+        "truncated": 15,
+        "errors": 0
+      },
+      "coding": {
+        "solved": 23,
+        "n": 32,
+        "pct": 71.875,
+        "truncated": 1,
+        "errors": 0
+      },
+      "mmlu": {
+        "solved": 87,
+        "n": 98,
+        "pct": 88.77551020408163,
+        "truncated": 2,
+        "errors": 0
+      },
+      "needle": {
+        "solved": 18,
+        "n": 18,
+        "pct": 100.0,
+        "truncated": 0,
+        "errors": 0
+      },
+      "agentbench": {
+        "solved": 6,
+        "n": 12,
+        "pct": 50.0
+      }
+    }
+  }
+]

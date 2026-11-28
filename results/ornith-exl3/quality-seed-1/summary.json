@@ -1,0 +1,85 @@
+{
+  "model": "Ornith-1.5-122B",
+  "seed": 1,
+  "conc": 4,
+  "subset": "core",
+  "parts": {
+    "arith": {
+      "n": 24,
+      "solved": 17,
+      "pct": 70.8,
+      "wilson95": [
+        0.508,
+        0.851
+      ],
+      "errors": 0,
+      "truncated": 5,
+      "completion_tokens": 154277,
+      "solved_strict": 17
+    },
+    "coding": {
+      "n": 16,
+      "solved": 10,
+      "pct": 62.5,
+      "wilson95": [
+        0.386,
+        0.815
+      ],
+      "errors": 0,
+      "truncated": 6,
+      "completion_tokens": 206916,
+      "solved_strict": 10,
+      "grade_infra_errors": 0
+    },
+    "mmlu": {
+      "n": 49,
+      "solved": 40,
+      "pct": 81.6,
+      "wilson95": [
+        0.686,
+        0.9
+      ],
+      "errors": 0,
+      "truncated": 3,
+      "completion_tokens": 73102
+    },
+    "needle": {
+      "n": 3,
+      "solved": 3,
+      "pct": 100.0,
+      "wilson95": [
+        0.438,
+        1.0
+      ],
+      "errors": 0,
+      "truncated": 0,
+      "completion_tokens": 544,
+      "by_length": {
+        "32k": "3/3 (28779 tok)",
+        "128k": "3/3 (114725 tok)",
+        "240k": "3/3 (216403 tok)"
+      }
+    }
+  },
+  "maxtok": {
+    "arith": 16384,
+    "coding": 16384,
+    "mmlu": 8192,
+    "needle": 8192
+  },
+  "wall_s": 8452.8,
+  "sampling": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 1.5
+    },
+    "coding_sampling": {
+      "temperature": 0.6,
+      "presence_penalty": 0.0
+    },
+    "extra_body": {}
+  }
+}

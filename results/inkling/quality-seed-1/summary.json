@@ -1,0 +1,53 @@
+{
+  "model": "inkling-2-mini",
+  "seed": 1,
+  "conc": 24,
+  "subset": "core",
+  "parts": {
+    "arith": {
+      "n": 24,
+      "solved": 16,
+      "pct": 66.7,
+      "wilson95": [
+        0.467,
+        0.82
+      ],
+      "errors": 0,
+      "truncated": 8,
+      "completion_tokens": 401757,
+      "solved_strict": 16
+    },
+    "coding": {
+      "n": 16,
+      "solved": 12,
+      "pct": 75.0,
+      "wilson95": [
+        0.505,
+        0.898
+      ],
+      "errors": 0,
+      "truncated": 0,
+      "completion_tokens": 182385,
+      "solved_strict": 12,
+      "grade_infra_errors": 0
+    }
+  },
+  "maxtok": {
+    "arith": 32768,
+    "coding": 32768,
+    "mmlu": 8192,
+    "needle": 8192
+  },
+  "wall_s": 1668.6,
+  "sampling": {
+    "sampling": {
+      "temperature": 1.0
+    },
+    "extra_body": {
+      "reasoning_effort": "high",
+      "chat_template_kwargs": {
+        "reasoning_effort": "high"
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "model": "Qwen3.8-27B",
+  "seed": 2,
+  "conc": 8,
+  "subset": "core",
+  "parts": {
+    "arith": {
+      "n": 24,
+      "solved": 19,
+      "pct": 79.2,
+      "wilson95": [
+        0.595,
+        0.908
+      ],
+      "errors": 0,
+      "truncated": 4,
+      "completion_tokens": 269537,
+      "solved_strict": 19
+    },
+    "coding": {
+      "n": 16,
+      "solved": 8,
+      "pct": 50.0,
+      "wilson95": [
+        0.28,
+        0.72
+      ],
+      "errors": 0,
+      "truncated": 5,
+      "completion_tokens": 352039,
+      "solved_strict": 8,
+      "grade_infra_errors": 0
+    },
+    "mmlu": {
+      "n": 49,
+      "solved": 40,
+      "pct": 81.6,
+      "wilson95": [
+        0.686,
+        0.9
+      ],
+      "errors": 0,
+      "truncated": 4,
+      "completion_tokens": 97382
+    },
+    "needle": {
+      "n": 3,
+      "solved": 3,
+      "pct": 100.0,
+      "wilson95": [
+        0.438,
+        1.0
+      ],
+      "errors": 0,
+      "truncated": 0,
+      "completion_tokens": 737,
+      "by_length": {
+        "32k": "3/3 (29661 tok)",
+        "128k": "3/3 (114421 tok)",
+        "240k": "3/3 (216498 tok)"
+      }
+    }
+  },
+  "maxtok": {
+    "arith": 32768,
+    "coding": 32768,
+    "mmlu": 8192,
+    "needle": 8192
+  },
+  "wall_s": 4322.4,
+  "sampling": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0
+    },
+    "extra_body": {}
+  }
+}
